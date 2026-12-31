@@ -1,43 +1,90 @@
-## Hi there 👋
+<!-- Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Hi%20there%2C%20I'm%20Devon!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Accountant%20Turned%20Programmer%20%7C%20Business%20Manager&descAlignY=58&descSize=17" width="100%" alt="Devon Header Banner" />
+</div>
 
-My name is Devon. I'am an Accountant turned programmer.
-
-## About Me
-
-Accountant, Programmer, Business Manager, All Round Great Guy.
-
-I love all types of coding and development and anything to do with technology. I also love gaming, reading and 
-learning new skills.
-
-I am interested in Python Programming, Database Management, General Management, Business Development, Finance, and Procurement.
-
-### Programming
-
-I mainly code in Python but know a bit of HTML, CSS and JAVA.
-
-<p align="left">
-    <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-    <a href="https://www.w3schools.com/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/html5/html5-original-wordmark.svg" alt="HTML" width="40" height="40"/> </a>
-    <a href="https://www.w3schools.com/css/css_intro.asp" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/css3/css3-original-wordmark.svg" alt="CSS" width="40" height="40"/> </a> </a>
-    <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Bridging+Finance%2C+Business+%26+Technology;Currently+leveling+up+in+PowerShell;Gamer+%E2%80%A2+Reader+%E2%80%A2+All-Round+Great+Guy" alt="Typing SVG" />
 </p>
 
-### 🌱 I’m currently learning
+<!-- Profile Views -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Devon-GS&color=38bdf8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
-- Powershell
-- Linux Command Line
+---
 
-<!--
-**Devon-GS/Devon-GS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👋 About Me
 
-Here are some ideas to get you started:
+I'm **Devon** — an **Accountant turned Programmer**, **Business Manager**, and self-proclaimed **All-Round Great Guy**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I love all things coding, software development, and technology, and I'm passionate about combining analytical business expertise with practical software solutions. Outside of tech and finance, you'll usually find me **gaming**, **reading**, or **picking up a new skill**.
+
+---
+
+## 🧭 Where Business Meets Code
+
+| 💻 Tech & Development | 📊 Business & Finance |
+| :--- | :--- |
+| 🐍 **Python Programming** | 💰 **Accounting & Finance** |
+| 🗄️ **Database Management** | 📋 **General Management** |
+| 🌐 **Web Fundamentals** *(HTML & CSS)* | 📈 **Business Development** |
+| ⚙️ **Command Line & Automation** | 🤝 **Procurement** |
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages & Tools
+I mainly code in **Python**, with working knowledge of **HTML**, **CSS**, **Java**, and the **Linux Command Line**:
+
+<p align="left">
+  <a href="https://www.python.org" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  </a>
+  <a href="https://www.java.com" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  </a>
+  <img src="https://img.shields.io/badge/Linux_Command_Line-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Command Line" />
+</p>
+
+### 🌱 Currently Learning
+<p align="left">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Devon-GS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="Devon-GS GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devon-GS&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" height="175" />
+</p>
+
+
+---
+## 📫 Connect With Me
+<p align="left">
+ </a>
+  <a href="https://devon-gs.github.io/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-2C5364?style=for-the-badge&&logo=githubpages" alt="Website" />
+  </a>
+  <a href="https://www.linkedin.com/in/devonschuin" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <!-- <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p> -->
+
+<!-- Footer Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="Footer Wave" />
+</div>
