@@ -65,8 +65,7 @@ I mainly code in **Python**, with working knowledge of **HTML**, **CSS**, **Java
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Devon-GS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="Devon-GS GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devon-GS&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" height="175" />
+  <img src="https://streak-stats.demolab.com/?user=Devon-GS&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Devon-GS GitHub Streak" />
 </p>
 
 
